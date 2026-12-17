@@ -256,6 +256,7 @@ view, text, input, textarea, button, scroll-view {
 }
 
 .page-title {
+  white-space: nowrap;
   font-size: 64rpx;
   font-weight: 700;
   letter-spacing: 1rpx;

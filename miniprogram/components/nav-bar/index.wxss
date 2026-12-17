@@ -47,6 +47,7 @@
 }
 
 .nav-brand-text {
+  white-space: nowrap;
   font-size: 44rpx;
   font-weight: 700;
   letter-spacing: 2rpx;
@@ -54,6 +55,7 @@
 }
 
 .nav-title {
+  white-space: nowrap;
   font-size: 41rpx;
   font-weight: 600;
   color: #14201A;

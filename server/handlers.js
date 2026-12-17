@@ -683,7 +683,7 @@ async function exportData(userId) {
   })
   return {
     exported_at: new Date().toISOString(),
-    app: '拾链 LinkMemo',
+    app: '聊天手账 LinkMemo',
     version: '1.1.0',
     items,
     categories,

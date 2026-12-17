@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: '读取剪贴板为空怎么办？',
-    a: '请先在微信中多选并复制聊天内容，再回到拾链点击「读取剪贴板」；也可以直接长按输入框手动粘贴。'
+    a: '请先在微信中多选并复制聊天内容，再回到聊天手账点击「读取剪贴板」；也可以直接长按输入框手动粘贴。'
   },
   {
     q: '为什么链接不能在小程序内打开？',
@@ -54,7 +54,7 @@ Page({
       },
       {
         title: '粘贴或读取剪贴板',
-        desc: '回到拾链，粘贴到输入框，或点击「读取剪贴板」按钮。',
+        desc: '回到聊天手账，粘贴到输入框，或点击「读取剪贴板」按钮。',
         icon: '/assets/icons/clipboard-green.png'
       },
       {
@@ -109,7 +109,7 @@ Page({
   },
 
   onCopyFeedback() {
-    const text = '拾链问题反馈\n小程序版本：v' + this.data.version +
+    const text = '聊天手账问题反馈\n小程序版本：v' + this.data.version +
       '\n运行模式：' + this.data.modeLabel +
       '\n问题描述：\n复现步骤：\n补充截图或说明：'
     wx.setClipboardData({

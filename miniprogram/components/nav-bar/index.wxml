@@ -6,7 +6,7 @@
 
     <view wx:if="{{brand}}" class="nav-brand">
       <image class="nav-brand-icon" src="/assets/icons/link-green.png" mode="aspectFit" />
-      <text class="nav-brand-text">拾链</text>
+      <text class="nav-brand-text">聊天手账</text>
     </view>
 
     <view wx:if="{{title}}" class="nav-title {{showBack ? 'nav-title-center' : ''}}">{{title}}</view>

@@ -3,7 +3,7 @@
 
   <view class="hero">
     <view class="hero-brand">
-      <view class="hero-title">拾链</view>
+      <view class="hero-title">聊天手账</view>
       <view class="logo-tile">
         <image class="logo-icon" src="/assets/icons/link-green.png" mode="aspectFit" />
       </view>

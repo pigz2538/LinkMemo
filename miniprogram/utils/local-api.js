@@ -613,7 +613,7 @@ const localApi = {
     const db = loadDb()
     return {
       exported_at: new Date().toISOString(),
-      app: '拾链 LinkMemo',
+      app: '聊天手账 LinkMemo',
       version: config.version,
       user: clone(db.user),
       items: clone(db.items),

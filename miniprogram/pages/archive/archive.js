@@ -780,7 +780,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '拾链 · 我的归档',
+      title: '聊天手账 · 我的归档',
       path: '/pages/archive/archive'
     }
   }

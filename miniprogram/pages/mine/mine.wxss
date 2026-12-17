@@ -324,6 +324,7 @@
 }
 
 .about-title {
+  white-space: nowrap;
   margin-top: 16rpx;
   font-size: 46rpx;
   font-weight: 700;

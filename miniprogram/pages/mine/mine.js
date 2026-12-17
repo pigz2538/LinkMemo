@@ -331,7 +331,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '拾链 · 把微信聊天里的有用内容收集起来',
+      title: '聊天手账 · 把微信聊天里的有用内容收集起来',
       path: '/pages/collect/collect'
     }
   }

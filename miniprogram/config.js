@@ -1,5 +1,5 @@
 module.exports = {
-  appName: '拾链',
+  appName: '聊天手账',
   version: '1.1.0',
   backendMode: 'local',
   apiBaseUrl: 'http://47.95.148.233',

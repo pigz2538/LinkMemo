@@ -161,7 +161,7 @@ Page({
   onShareAppMessage() {
     const item = this.data.item
     return {
-      title: item ? item.title : '拾链 · 归档详情',
+      title: item ? item.title : '聊天手账 · 归档详情',
       path: '/pages/detail/detail?id=' + this.data.id
     }
   }

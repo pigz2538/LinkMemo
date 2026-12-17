@@ -68,6 +68,6 @@
       <view class="feedback-email" bindtap="onCopyEmail">反馈邮箱：{{feedbackEmail}}</view>
     </view>
 
-    <view class="help-footer">拾链 v{{version}} · {{modeLabel}}</view>
+    <view class="help-footer">聊天手账 v{{version}} · {{modeLabel}}</view>
   </view>
 </view>
