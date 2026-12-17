@@ -16,7 +16,8 @@
 
 ### 小程序资料
 
-- 头像：`docs/app-icon-chat-journal-144.png`（144×144 PNG，绿色聊天气泡手账图标）
+- 头像：`docs/app-icon-chat-journal-144.png`（144×144 PNG，绿色文件夹 + 收藏书签图标）
+- 头像原图：`docs/app-icon-chat-journal.png`
 - 简介：`docs/miniprogram-intro.txt`
 - 简介正文：聊天手账：把微信聊天里的链接、文章和文字随手收集，整理成可搜索的个人手账。支持分类标签、筛选检索与云端同步。
 

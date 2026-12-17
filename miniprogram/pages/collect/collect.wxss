@@ -26,16 +26,17 @@
   width: 88rpx;
   height: 88rpx;
   border-radius: 24rpx;
-  background: linear-gradient(145deg, #E7F6EC 0%, #DDF1E4 100%);
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 12rpx 30rpx rgba(46, 158, 91, 0.12);
 }
 
 .logo-icon {
-  width: 52rpx;
-  height: 52rpx;
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 18rpx;
+  box-shadow: 0 10rpx 24rpx rgba(46, 158, 91, 0.2);
 }
 
 .hero-title {

@@ -42,8 +42,8 @@
 }
 
 .nav-brand-icon {
-  width: 46rpx;
-  height: 46rpx;
+  width: 52rpx;
+  height: 52rpx;
 }
 
 .nav-brand-text {

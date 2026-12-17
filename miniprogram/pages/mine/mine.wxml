@@ -177,7 +177,7 @@
   <view wx:if="{{showAboutSheet}}" class="sheet about-sheet">
     <view class="sheet-handle"></view>
     <view class="about-logo">
-      <image class="about-logo-icon" src="/assets/icons/link-green.png" mode="aspectFit" />
+      <image class="about-logo-icon" src="/assets/images/app-icon.png" mode="aspectFit" />
     </view>
     <view class="about-title">聊天手账</view>
     <view class="about-version">v{{version}}</view>
